@@ -1,0 +1,25 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+secrets
+secrets.*
+.secrets
+.secrets.*
+*.pem
+*.key
+
+# Virtual environments and Python build/test outputs
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+coverage
+coverage.*
+.coverage
+.coverage.*
+htmlcov/
