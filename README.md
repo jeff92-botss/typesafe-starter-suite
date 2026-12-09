@@ -93,3 +93,7 @@ TypeSafe docs: <https://docs.typesafe.ai>. Use the
 [System One API](https://docs.typesafe.ai/api/system-one) and the
 [Python SDK](https://docs.typesafe.ai/sdk/python) when you change a request.
 The files here are the eight decision tables.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
